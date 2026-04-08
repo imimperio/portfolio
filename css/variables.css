@@ -1,0 +1,79 @@
+/* ============================================
+   Design System Variables
+   Inspired by betteropenbaarbestuur.nl
+   ============================================ */
+
+:root {
+  /* --- Colors --- */
+  --pink: #f0c4ff;
+  --pink-light: #f7deff;
+  --blue: #2932ff;
+  --yellow: #fcf2a4;
+  --semi-dark: #070c77;
+  --dark: #000224;
+  --white: white;
+
+  /* --- Border Radius --- */
+  --radius-xl: 125px;
+  --radius-lg: 90px;
+  --radius-md: 35px;
+  --radius-sm: 20px;
+  --radius-xs: 12px;
+
+  /* --- Spacing Scale --- */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 80px;
+  --space-4xl: 120px;
+
+  /* --- Font Families --- */
+  --font-heading: 'Esklarheitkurrent', Arial, sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  /* --- Font Sizes --- */
+  --text-xs: 14px;
+  --text-sm: 16px;
+  --text-base: 18px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 28px;
+  --text-3xl: 30px;
+  --text-4xl: 38px;
+  --text-5xl: 60px;
+  --text-6xl: 80px;
+  --text-7xl: 110px;
+  --text-8xl: 150px;
+
+  /* --- Line Heights --- */
+  --leading-tight: 1.1em;
+  --leading-snug: 1.3em;
+  --leading-normal: 1.5em;
+  --leading-relaxed: 1.6em;
+
+  /* --- Transitions --- */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
+
+  /* --- Shadows --- */
+  --shadow-sm: 0 4px 6px rgba(41, 50, 255, 0.08);
+  --shadow-md: -8px 10px rgba(41, 50, 255, 0.12);
+  --shadow-lg: -14px 15px rgba(41, 50, 255, 0.16);
+
+  /* --- Container Widths --- */
+  --container-sm: 750px;
+  --container-md: 940px;
+  --container-lg: 1100px;
+  --container-xl: 1260px;
+}
+
+/* --- Dark Mode Variables --- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Override if needed for dark mode */
+  }
+}
