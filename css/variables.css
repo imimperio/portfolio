@@ -7,15 +7,18 @@
   /* --- Colors --- */
   --pink: #f0c4ff;
   --pink-light: #f7deff;
+  --pink-dark: #FF5AA1;
   --blue: #2932ff;
   --yellow: #fcf2a4;
-  --semi-dark: #070c77;
+  --black: #212833;
   --dark: #000224;
   --white: white;
+  --cream: #FFFDFB;
+  --beige: #F3ECE5;
 
   /* --- Border Radius --- */
-  --radius-xl: 125px;
-  --radius-lg: 90px;
+  --radius-xl: 110px;
+  --radius-lg: 84px;
   --radius-md: 35px;
   --radius-sm: 20px;
   --radius-xs: 12px;
@@ -60,9 +63,9 @@
   --transition-slow: 0.3s ease;
 
   /* --- Shadows --- */
-  --shadow-sm: 0 4px 6px rgba(41, 50, 255, 0.08);
-  --shadow-md: -8px 10px rgba(41, 50, 255, 0.12);
-  --shadow-lg: -14px 15px rgba(41, 50, 255, 0.16);
+  --shadow-sm: 0 4px 6px rgba(33, 40, 51, 0.08);
+  --shadow-md: -8px 10px rgba(33, 40, 51, 0.12);
+  --shadow-lg: -14px 15px rgba(33, 40, 51, 0.16);
 
   /* --- Container Widths --- */
   --container-sm: 750px;

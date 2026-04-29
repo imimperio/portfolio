@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Name - Case Study | Patita UX/UI Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase-detail.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    h1, h2, h3, h4, h5, h6, .nav-link, .btn, .tool-name,
+    .detail-hero-title, .detail-hero-badge, .card-label, .feature-title {
+      font-family: 'Nunito', Arial, sans-serif !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- ============================================
+       Navigation
+       ============================================ -->
+  <nav class="navbar-wrapper">
+    <div class="navbar">
+      <div class="nav-menu-wrapper">
+        <div class="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#showcase" class="nav-link">All Work</a>
+          <a href="#overview" class="nav-link">Overview</a>
+          <a href="#challenge" class="nav-link">Process</a>
+          <a href="#outcome" class="nav-link">Results</a>
+          <a href="index.html#footer" class="btn btn-sm">Contact</a>
+        </div>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       Hero Section
+       ============================================ -->
+  <section class="detail-hero">
+    <div class="container">
+      <div class="detail-hero-container">
+        <div class="detail-hero-content">
+          <a href="index.html" class="detail-hero-back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Back to Work
+          </a>
+
+          <div class="detail-hero-badges">
+            <span class="detail-hero-badge">Website</span>
+            <span class="detail-hero-badge">UX/UI Design</span>
+          </div>
+
+          <h1 class="detail-hero-title">Project Name</h1>
+          <p class="detail-hero-desc">
+            A brief description of the project highlighting the main challenge and your approach to solving it.
+          </p>
+        </div>
+
+        <div class="detail-hero-image">
+          <img src="images/projects/project-hero.jpg" alt="Project Hero Image"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect fill=%22%23f0c4ff%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%22300%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EProject%20Hero%20Image%3C/text%3E%3C/svg%3E'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Overview Section
+       ============================================ -->
+  <section id="overview" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Project Overview</h2>
+      </div>
+
+      <div class="overview-content">
+        <p>
+          Start with a 1-2 paragraph summary of the project. Explain what the project is, who it was for, and what you aimed to achieve. This gives readers context before diving into details.
+        </p>
+        <p>
+          Add a second paragraph that highlights the impact or significance of the project. Mention any constraints, timelines, or unique challenges that shaped your approach.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Meta Info Card
+       ============================================ -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="meta-card">
+        <div class="meta-grid">
+          <div class="meta-item">
+            <div class="meta-label">Timeline</div>
+            <div class="meta-value">Jan 2025 - Apr 2025</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Client</div>
+            <div class="meta-value">Client Name</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Project Type</div>
+            <div class="meta-value">Website Redesign</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Challenge & Role Section
+       ============================================ -->
+  <section id="challenge" class="detail-section">
+    <div class="container">
+      <div class="challenge-card">
+        <span class="card-label">The Challenge</span>
+        <div class="challenge-content">
+          <h3>Problem Statement</h3>
+          <p>
+            Describe the core problem or pain point that users were experiencing. What wasn't working? What was the business impact?
+          </p>
+          <p>
+            Add more details about the context. What research or insights led you to understand this problem? Mention any constraints you were working within.
+          </p>
+        </div>
+      </div>
+
+      <div class="role-card">
+        <span class="card-label">My Role</span>
+        <div class="role-content">
+          <h3>Responsibilities</h3>
+          <p>
+            Explain your specific role in the project. Were you the lead designer, part of a team, or working independently?
+          </p>
+          <p>
+            List your key responsibilities and what you contributed to the project's success. This helps readers understand your expertise and capabilities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Tools Section
+       ============================================ -->
+  <section id="tools" class="detail-section tools-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Tools & Technologies</h2>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Figma Icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M5.5 7.5A2.5 2.5 0 0 1 8 5a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1 0-9z"/>
+              <path d="M15.5 7.5A2.5 2.5 0 0 1 18 5a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1 0-9z"/>
+            </svg>
+          </div>
+          <span class="tool-name">Figma</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Design Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 21v-6m0-6V3m9 9h-6m-6 0H3"/>
+            </svg>
+          </div>
+          <span class="tool-name">Design System</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Research Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="M21 21l-4.35-4.35"/>
+            </svg>
+          </div>
+          <span class="tool-name">User Research</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Prototype Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+              <path d="M8 21h8m-4-4v4"/>
+            </svg>
+          </div>
+          <span class="tool-name">Prototyping</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Test Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22,4 12,14.01 9,11.01"/>
+            </svg>
+          </div>
+          <span class="tool-name">Usability Testing</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- FigJam Icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8" cy="8" r="1.5" fill="white"/>
+              <circle cx="16" cy="8" r="1.5" fill="white"/>
+              <path d="M8 16h8" stroke="white" stroke-width="2"/>
+            </svg>
+          </div>
+          <span class="tool-name">FigJam</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Wireframe Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="9" y1="9" x2="9" y2="21"/>
+            </svg>
+          </div>
+          <span class="tool-name">Wireframing</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <!-- Handoff Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7,10 12,15 17,10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </div>
+          <span class="tool-name">Developer Handoff</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Design Process Section
+       ============================================ -->
+  <section id="process" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Design Process</h2>
+      </div>
+
+      <div class="process-steps">
+        <!-- Step 1 -->
+        <div class="process-step">
+          <div class="process-step-number">01</div>
+          <div class="process-step-content">
+            <h3>Discovery & Research</h3>
+            <p>
+              Describe how you started the project. What research methods did you use? What insights did you gather from stakeholders or users?
+            </p>
+            <p>
+              Mention any competitive analysis, user interviews, or surveys that helped inform your understanding of the problem space.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="process-step">
+          <div class="process-step-number">02</div>
+          <div class="process-step-content">
+            <h3>Define & Ideate</h3>
+            <p>
+              Explain how you synthesized your research into actionable insights. How did you define the problem statement and user personas?
+            </p>
+            <p>
+              Describe your ideation process—brainstorming sessions, sketching, or workshops that led to initial concepts.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="process-step">
+          <div class="process-step-number">03</div>
+          <div class="process-step-content">
+            <h3>Design & Iterate</h3>
+            <p>
+              Walk through your design process. How did you move from wireframes to high-fidelity designs?
+            </p>
+            <p>
+              Describe how you incorporated feedback and iterated on your designs. What were the major revisions and why?
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="process-step">
+          <div class="process-step-number">04</div>
+          <div class="process-step-content">
+            <h3>Test & Validate</h3>
+            <p>
+              Explain how you tested your designs. What testing methods did you use—usability testing, A/B testing, or stakeholder reviews?
+            </p>
+            <p>
+              Share what you learned from testing and how it influenced the final design decisions.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="process-step">
+          <div class="process-step-number">05</div>
+          <div class="process-step-content">
+            <h3>Deliver & Handoff</h3>
+            <p>
+              Describe the final deliverables and how you handed off to developers. What design assets were provided?
+            </p>
+            <p>
+              Mention any ongoing support or iterations after launch. How has the product evolved since your initial design?
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Key Features Section
+       ============================================ -->
+  <section id="features" class="detail-section features-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Key Features</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Feature Name 1</h3>
+          <p class="feature-desc">
+            Describe a key feature and how it solves a user need. Focus on the value it provides.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Feature Name 2</h3>
+          <p class="feature-desc">
+            Describe another key feature and its impact on the user experience or business goals.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Feature Name 3</h3>
+          <p class="feature-desc">
+            Highlight a unique aspect of your design that makes this solution special.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Feature Name 4</h3>
+          <p class="feature-desc">
+            Describe a feature that addresses a specific pain point mentioned in the challenge.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Screenshots/Gallery Section
+       ============================================ -->
+  <section id="gallery" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Visual Gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/projects/screenshot-1.jpg" alt="Screenshot 1"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect fill=%22%23f7deff%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%22300%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2220%22 font-family=%22sans-serif%22%3EScreenshot%201%3C/text%3E%3C/svg%3E'">
+          <div class="gallery-caption">
+            <p>Dashboard view showing key metrics and navigation</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/projects/screenshot-2.jpg" alt="Screenshot 2"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect fill=%22%23f0c4ff%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%22300%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2220%22 font-family=%22sans-serif%22%3EScreenshot%202%3C/text%3E%3C/svg%3E'">
+          <div class="gallery-caption">
+            <p>User flow showing the onboarding experience</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/projects/screenshot-3.jpg" alt="Screenshot 3"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect fill=%22%23f7deff%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%22300%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2220%22 font-family=%22sans-serif%22%3EScreenshot%203%3C/text%3E%3C/svg%3E'">
+          <div class="gallery-caption">
+            <p>Component library showcasing the design system</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/projects/screenshot-4.jpg" alt="Screenshot 4"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect fill=%22%23f0c4ff%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%22300%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2220%22 font-family=%22sans-serif%22%3EScreenshot%204%3C/text%3E%3C/svg%3E'">
+          <div class="gallery-caption">
+            <p>Mobile responsive views for key screens</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Outcome/Results Section
+       ============================================ -->
+  <section id="outcome" class="detail-section outcome-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Outcome & Results</h2>
+      </div>
+
+      <div class="outcome-grid">
+        <div class="outcome-metric">
+          <div class="outcome-value">40%</div>
+          <div class="outcome-label">Increase in User Engagement</div>
+        </div>
+        <div class="outcome-metric">
+          <div class="outcome-value">25%</div>
+          <div class="outcome-label">Reduction in Task Time</div>
+        </div>
+        <div class="outcome-metric">
+          <div class="outcome-value">92%</div>
+          <div class="outcome-label">User Satisfaction Score</div>
+        </div>
+      </div>
+
+      <div class="outcome-content">
+        <p>
+          Summarize the impact of your design. How did it improve the user experience? What business metrics were positively affected?
+        </p>
+        <p>
+          Share any feedback from stakeholders or users after launch. What were the unexpected positive outcomes?
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Reflections Section
+       ============================================ -->
+  <section id="reflections" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Reflections & Learnings</h2>
+      </div>
+
+      <div class="reflections-card">
+        <div class="reflections-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+            <path d="M12 17h.01"/>
+          </svg>
+          What I Learned
+        </div>
+        <div class="reflections-list">
+          <div class="reflection-item">
+            <p>
+              Share a key insight from this project. What did you learn about your craft, process, or working with stakeholders?
+            </p>
+          </div>
+          <div class="reflection-item">
+            <p>
+              Reflect on what you would do differently next time. What challenges could have been handled better?
+            </p>
+          </div>
+          <div class="reflection-item">
+            <p>
+              Mention how this project influenced your future work or design philosophy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CTA Section
+       ============================================ -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Let's Work Together</h2>
+      <div class="cta-content">
+        <p>
+          Have a project in mind? I'd love to hear about it. Let's create something amazing together.
+        </p>
+      </div>
+      <a href="mailto:hello@example.com" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Footer
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <h2>Let's Connect</h2>
+        <p>
+          I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+          </a>
+          <a href="https://dribbble.com" class="social-link" target="_blank" rel="noopener" aria-label="Dribbble">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.31-6.38z"/>
+            </svg>
+          </a>
+          <a href="https://behance.net" class="social-link" target="_blank" rel="noopener" aria-label="Behance">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/>
+            </svg>
+          </a>
+          <a href="mailto:hello@example.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Patita. UX/UI Portfolio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

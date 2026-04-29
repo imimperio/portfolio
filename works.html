@@ -8,6 +8,7 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase-detail.css">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,21 +52,21 @@
        ============================================ -->
   <section class="section">
     <div class="container">
-      <a href="index.html" class="back-link">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M19 12H5M12 19l-7-7 7-7"/>
+      <a href="index.html" class="detail-hero-back" style="color: var(--black);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M19 12H5M12 5l-7 7 7 7"/>
         </svg>
-        Back to Home
+        Back to Work
       </a>
 
-      <div class="works-header" data-animate>
-        <h1>All <span class="highlight">Projects</span></h1>
+      <div class="works-header" data-animate style="padding: 32px 0;">
+        <h1> <span class="highlight">Projects</span> Showcase</h1>
         <p style="max-width: 600px; margin: 16px auto; opacity: 0.9;">
           A comprehensive collection of my design work across various domains and platforms.
         </p>
       </div>
 
-      <div class="works-filters" data-animate data-animate-delay="1">
+      <div class="works-filters" data-animate data-animate-delay="1" style="margin-bottom: 0;">
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="mobile">Mobile</button>
         <button class="filter-btn" data-filter="web">Web</button>
@@ -77,19 +78,22 @@
   <!-- ============================================
        Works Grid
        ============================================ -->
-  <section class="section">
+  <section class="section" style="padding: 0 0 40px 0;">
     <div class="container">
-      <div class="works-grid">
+      <div class="showcase-grid works-grid">
         <!-- Project 1 -->
-        <article class="work-item project-card" data-category="mobile" data-animate>
-          <span class="project-badge">Mobile</span>
-          <img src="images/projects/project-1.jpg" alt="E-Commerce App" class="project-image"
-               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22280%22%3E%3Crect fill=%22%232932ff%22 width=%22400%22 height=%22280%22/%3E%3Ctext x=%22200%22 y=%22140%22 text-anchor=%22middle%22 fill=%22%23f0c4ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EE-Commerce%3C/text%3E%3C/svg%3E'">
-          <div class="project-content">
-            <div class="project-content-inner">
-              <h3 class="project-title">E-Commerce App</h3>
-              <p class="project-desc">A seamless shopping experience with intuitive navigation and personalized recommendations.</p>
-              <a href="#" class="project-link">
+        <article class="work-item showcase-item" data-category="mobile" data-animate>
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
+              <img src="images/projects/project-1.jpg" alt="E-Commerce App" class="showcase-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%232932ff%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%23f0c4ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EE-Commerce%3C/text%3E%3C/svg%3E'">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Mobile</span>
+              <h3 class="showcase-title">E-Commerce App</h3>
+              <p class="showcase-desc">A seamless shopping experience with intuitive navigation and personalized recommendations.</p>
+              <a href="#" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -100,15 +104,18 @@
         </article>
 
         <!-- Project 2 -->
-        <article class="work-item project-card" data-category="web" data-animate data-animate-delay="1">
-          <span class="project-badge">Web</span>
-          <img src="images/projects/project-2.jpg" alt="Banking Dashboard" class="project-image"
-               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22280%22%3E%3Crect fill=%22%23070c77%22 width=%22400%22 height=%22280%22/%3E%3Ctext x=%22200%22 y=%22140%22 text-anchor=%22middle%22 fill=%22%23f0c4ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EBanking%3C/text%3E%3C/svg%3E'">
-          <div class="project-content">
-            <div class="project-content-inner">
-              <h3 class="project-title">Banking Dashboard</h3>
-              <p class="project-desc">Financial management platform with clear data visualization and user-friendly interface.</p>
-              <a href="#" class="project-link">
+        <article class="work-item showcase-item" data-category="web" data-animate data-animate-delay="1">
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
+              <img src="images/projects/project-2.jpg" alt="Banking Dashboard" class="showcase-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23070c77%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%23f0c4ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EBanking%3C/text%3E%3C/svg%3E'">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Web</span>
+              <h3 class="showcase-title">Banking Dashboard</h3>
+              <p class="showcase-desc">Financial management platform with clear data visualization and user-friendly interface.</p>
+              <a href="#" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -119,15 +126,18 @@
         </article>
 
         <!-- Project 3 -->
-        <article class="work-item project-card" data-category="branding" data-animate data-animate-delay="2">
-          <span class="project-badge">Branding</span>
-          <img src="images/projects/project-3.jpg" alt="Brand Identity System" class="project-image"
-               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22280%22%3E%3Crect fill=%22%23fcf2a4%22 width=%22400%22 height=%22280%22/%3E%3Ctext x=%22200%22 y=%22140%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EBranding%3C/text%3E%3C/svg%3E'">
-          <div class="project-content">
-            <div class="project-content-inner">
-              <h3 class="project-title">Brand Identity System</h3>
-              <p class="project-desc">Comprehensive brand guidelines and design system for a tech startup.</p>
-              <a href="#" class="project-link">
+        <article class="work-item showcase-item" data-category="branding" data-animate data-animate-delay="2">
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
+              <img src="images/projects/project-3.jpg" alt="Brand Identity System" class="showcase-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23fcf2a4%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EBranding%3C/text%3E%3C/svg%3E'">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Branding</span>
+              <h3 class="showcase-title">Brand Identity System</h3>
+              <p class="showcase-desc">Comprehensive brand guidelines and design system for a tech startup.</p>
+              <a href="#" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -138,15 +148,18 @@
         </article>
 
         <!-- Project 4 -->
-        <article class="work-item project-card" data-category="mobile" data-animate data-animate-delay="3">
-          <span class="project-badge">Mobile</span>
-          <img src="images/projects/project-4.jpg" alt="Fitness Tracker App" class="project-image"
-               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22280%22%3E%3Crect fill=%22%23f0c4ff%22 width=%22400%22 height=%22280%22/%3E%3Ctext x=%22200%22 y=%22140%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EFitness%3C/text%3E%3C/svg%3E'">
-          <div class="project-content">
-            <div class="project-content-inner">
-              <h3 class="project-title">Fitness Tracker App</h3>
-              <p class="project-desc">Health and fitness app with workout plans, progress tracking, and social features.</p>
-              <a href="#" class="project-link">
+        <article class="work-item showcase-item" data-category="mobile" data-animate data-animate-delay="3">
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
+              <img src="images/projects/project-4.jpg" alt="Fitness Tracker App" class="showcase-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23f0c4ff%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EFitness%3C/text%3E%3C/svg%3E'">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Mobile</span>
+              <h3 class="showcase-title">Fitness Tracker App</h3>
+              <p class="showcase-desc">Health and fitness app with workout plans, progress tracking, and social features.</p>
+              <a href="#" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -157,15 +170,18 @@
         </article>
 
         <!-- Project 5 -->
-        <article class="work-item project-card" data-category="web" data-animate data-animate-delay="4">
-          <span class="project-badge">Web</span>
-          <img src="images/projects/project-5.jpg" alt="SaaS Landing Page" class="project-image"
-               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22280%22%3E%3Crect fill=%22%23070c77%22 width=%22400%22 height=%22280%22/%3E%3Ctext x=%22200%22 y=%22140%22 text-anchor=%22middle%22 fill=%22%23f0c4ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3ESaaS%3C/text%3E%3C/svg%3E'">
-          <div class="project-content">
-            <div class="project-content-inner">
-              <h3 class="project-title">SaaS Landing Page</h3>
-              <p class="project-desc">High-converting landing page for a B2B software solution.</p>
-              <a href="#" class="project-link">
+        <article class="work-item showcase-item" data-category="web" data-animate data-animate-delay="4">
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
+              <img src="images/projects/project-5.jpg" alt="SaaS Landing Page" class="showcase-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23070c77%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%23f0c4ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3ESaaS%3C/text%3E%3C/svg%3E'">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Web</span>
+              <h3 class="showcase-title">SaaS Landing Page</h3>
+              <p class="showcase-desc">High-converting landing page for a B2B software solution.</p>
+              <a href="#" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -176,15 +192,18 @@
         </article>
 
         <!-- Project 6 -->
-        <article class="work-item project-card" data-category="branding" data-animate data-animate-delay="5">
-          <span class="project-badge">Branding</span>
-          <img src="images/projects/project-6.jpg" alt="Restaurant Identity" class="project-image"
-               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22280%22%3E%3Crect fill=%22%23fcf2a4%22 width=%22400%22 height=%22280%22/%3E%3Ctext x=%22200%22 y=%22140%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3ERestaurant%3C/text%3E%3C/svg%3E'">
-          <div class="project-content">
-            <div class="project-content-inner">
-              <h3 class="project-title">Restaurant Identity</h3>
-              <p class="project-desc">Complete visual identity for a modern restaurant including menu and packaging.</p>
-              <a href="#" class="project-link">
+        <article class="work-item showcase-item" data-category="branding" data-animate data-animate-delay="5">
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
+              <img src="images/projects/project-6.jpg" alt="Restaurant Identity" class="showcase-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23fcf2a4%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22sans-serif%22%3ERestaurant%3C/text%3E%3C/svg%3E'">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Branding</span>
+              <h3 class="showcase-title">Restaurant Identity</h3>
+              <p class="showcase-desc">Complete visual identity for a modern restaurant including menu and packaging.</p>
+              <a href="#" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -193,12 +212,6 @@
             </div>
           </div>
         </article>
-      </div>
-
-      <!-- CTA Section -->
-      <div style="text-align: center; margin-top: var(--space-3xl);" data-animate>
-        <p style="margin-bottom: var(--space-lg);">Want to see more or discuss a project?</p>
-        <a href="mailto:hello@example.com" class="btn btn-primary">Get In Touch</a>
       </div>
     </div>
   </section>

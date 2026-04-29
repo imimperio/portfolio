@@ -406,6 +406,7 @@ function typeWriter(element, text, speed = 100) {
 function initScrollProgress() {
   // Create progress bar
   const progressBar = document.createElement('div');
+  progressBar.className = 'scroll-progress-bar';
   progressBar.style.cssText = `
     position: fixed;
     top: 0;

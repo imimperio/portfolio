@@ -174,6 +174,7 @@
             <span class="skill-item">User research</span>
             <span class="skill-item">User interface design</span>
             <span class="skill-item">Visual design</span>
+            <span class="skill-item">Vibe Code</span>
             <span class="skill-item">User interviewing</span>
             <span class="skill-item">Usability testing</span>
             <span class="skill-item">Design language system</span>
@@ -188,14 +189,13 @@
           <div class="skills-list-vertical">
             <span class="skill-item">Figma</span>
             <span class="skill-item">Figjam</span>
+            <span class="skill-item">Visual Studio Code</span>
+            <span class="skill-item">Miro</span>
             <span class="skill-item">Adobe Photoshop</span>
             <span class="skill-item">Adobe Illustrator</span>
+            <span class="skill-item">Task Management Tools</span>
+            <span class="skill-item">Wordpress Tools</span>
             <span class="skill-item">SketchUp</span>
-            <span class="skill-item">Trello</span>
-            <span class="skill-item">Miro</span>
-            <span class="skill-item">Clickup</span>
-            <span class="skill-item">Monday</span>
-            <span class="skill-item">Wordpress tools</span>
           </div>
         </div>
 
@@ -204,7 +204,6 @@
           <h3>Soft Skills</h3>
           <div class="skills-list-vertical">
             <span class="skill-item">Project management</span>
-            <span class="skill-item">Change management</span>
             <span class="skill-item">Communication</span>
             <span class="skill-item">Time Management</span>
             <span class="skill-item">Flexibility and Adaptability</span>
@@ -244,7 +243,7 @@
               <span class="showcase-badge">Website</span>
               <h3 class="showcase-title">Intranet Portal</h3>
               <p class="showcase-desc">Enterprise intranet focus on discovery and collaboration to fix pain points and support smooth daily work.</p>
-              <a href="#" class="showcase-link">
+              <a href="New-intranet.html" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -326,8 +325,8 @@
 
         .wrapper {
             position: relative;
-            width: 600px;
-            height: 600px;
+            width: min(600px, 90vw);
+            height: min(600px, 90vw);
             margin: 0 auto;
         }
 
@@ -349,8 +348,8 @@
 
         .center-circle {
             position: absolute;
-            width: 120px;
-            height: 120px;
+            width: min(120px, 18vw);
+            height: min(120px, 18vw);
             left: 50%;
             top: 50%;
             transform: translate(-50%, -50%);
@@ -360,13 +359,13 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 5px;
+            gap: clamp(3px, 0.8vw, 5px);
             z-index: 10;
         }
 
         .center-circle .icon {
-            width: 32px;
-            height: 32px;
+            width: clamp(24px, 4.5vw, 32px);
+            height: clamp(24px, 4.5vw, 32px);
             background: #92400E;
             border-radius: 4px;
             position: relative;
@@ -375,10 +374,10 @@
         .center-circle .icon::before {
             content: '';
             position: absolute;
-            top: 6px;
-            left: 6px;
-            right: 6px;
-            bottom: 6px;
+            top: clamp(4.5px, 1vw, 6px);
+            left: clamp(4.5px, 1vw, 6px);
+            right: clamp(4.5px, 1vw, 6px);
+            bottom: clamp(4.5px, 1vw, 6px);
             background: #D4A574;
             border-radius: 2px;
         }
@@ -386,29 +385,29 @@
         .center-circle .icon::after {
             content: '';
             position: absolute;
-            top: 3px;
+            top: clamp(2px, 0.5vw, 3px);
             left: 50%;
             transform: translateX(-50%);
             width: 0;
             height: 0;
-            border-left: 8px solid transparent;
-            border-right: 8px solid transparent;
-            border-bottom: 6px solid #92400E;
+            border-left: clamp(6px, 1.3vw, 8px) solid transparent;
+            border-right: clamp(6px, 1.3vw, 8px) solid transparent;
+            border-bottom: clamp(4.5px, 1vw, 6px) solid #92400E;
         }
 
         .center-circle .label {
             font-weight: bold;
-            font-size: 18px;
+            font-size: clamp(13px, 3.5vw, 18px);
             color: #6B21A8;
         }
 
         .card {
             position: absolute;
-            width: 180px;
+            width: min(180px, 28vw);
             background: white;
             border: 2px solid #8B5CF6;
             border-radius: 20px;
-            padding: 15px;
+            padding: clamp(10px, 2.5vw, 15px);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -419,25 +418,25 @@
 
         .card .badge {
             position: absolute;
-            top: -12px;
-            left: -12px;
-            width: 32px;
-            height: 32px;
+            top: clamp(-9px, -2vw, -12px);
+            left: clamp(-9px, -2vw, -12px);
+            width: clamp(24px, 5vw, 32px);
+            height: clamp(24px, 5vw, 32px);
             background: #fcf2a4;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             font-weight: bold;
-            font-size: 14px;
+            font-size: clamp(10px, 2.5vw, 14px);
             color: #6B21A8;
             border: 2px solid #8B5CF6;
         }
 
         .card .icon {
-            width: 40px;
-            height: 40px;
-            margin-bottom: 10px;
+            width: clamp(30px, 6vw, 40px);
+            height: clamp(30px, 6vw, 40px);
+            margin-bottom: clamp(6px, 1.5vw, 10px);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -451,13 +450,13 @@
 
         .card .title {
             font-weight: bold;
-            font-size: 16px;
+            font-size: clamp(12px, 3vw, 16px);
             color: #6B21A8;
-            margin-bottom: 5px;
+            margin-bottom: clamp(3px, 0.8vw, 5px);
         }
 
         .card .description {
-            font-size: 12px;
+            font-size: clamp(9px, 2.5vw, 12px);
             color: #1F2937;
             line-height: 1.4;
         }
@@ -524,17 +523,41 @@
     <script>
         const cards = document.querySelectorAll('.card');
         const steps = 5;
-        const radius = 210;
-        const cx = 300, cy = 300;
 
-        for (let i = 0; i < steps; i++) {
-            const angle = (i / steps) * 2 * Math.PI - Math.PI/2;
-            const x = cx + radius * Math.cos(angle);
-            const y = cy + radius * Math.sin(angle);
-            cards[i].style.left = x + 'px';
-            cards[i].style.top = y + 'px';
-            cards[i].style.transform = 'translate(-50%, -50%)';
+        function positionCards() {
+            const wrapper = document.querySelector('.wrapper');
+            if (!wrapper) return;
+
+            const wrapperSize = Math.min(wrapper.offsetWidth, wrapper.offsetHeight);
+            const radius = (wrapperSize * 0.35); // 35% of wrapper size
+            const cx = wrapperSize / 2;
+            const cy = wrapperSize / 2;
+
+            // Update SVG viewBox and circle to keep centered
+            const dashedRing = document.querySelector('.dashed-ring');
+            const svgCircle = document.querySelector('.dashed-ring circle');
+            if (dashedRing && svgCircle) {
+                dashedRing.setAttribute('viewBox', `0 0 ${wrapperSize} ${wrapperSize}`);
+                svgCircle.setAttribute('cx', cx);
+                svgCircle.setAttribute('cy', cy);
+                svgCircle.setAttribute('r', radius);
+            }
+
+            for (let i = 0; i < steps; i++) {
+                const angle = (i / steps) * 2 * Math.PI - Math.PI/2;
+                const x = cx + radius * Math.cos(angle);
+                const y = cy + radius * Math.sin(angle);
+                cards[i].style.left = x + 'px';
+                cards[i].style.top = y + 'px';
+                cards[i].style.transform = 'translate(-50%, -50%)';
+            }
         }
+
+        // Initial positioning
+        positionCards();
+
+        // Reposition on window resize
+        window.addEventListener('resize', positionCards);
 
         // Scroll rotation animation for dashed ring
         const dashedRing = document.querySelector('.dashed-ring');
