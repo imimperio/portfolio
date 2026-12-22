@@ -440,13 +440,13 @@ h6 { font-size: var(--text-lg); }
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: var(--space-xl);
+  gap: var(--space-md);
 }
 
 .skills-card {
   background-color: var(--cream);
   border-radius: var(--radius-md);
-  padding: var(--space-xl);
+  padding: var(--space-md);
   display: flex;
   flex-direction: column;
   transition: var(--transition-base);

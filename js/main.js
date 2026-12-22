@@ -124,15 +124,17 @@ function initSkillCardScrollAnimation() {
   const skillCards = document.querySelectorAll('.skills-card');
   if (skillCards.length < 3) return;
 
-  // Every card after the first slides up into place
-  const sliding = Array.from(skillCards).slice(1);
+  // Get card 2 and 3
+  const card2 = skillCards[1];
+  const card3 = skillCards[2];
+
   // IMPORTANT: Add class to disable transitions completely
-  sliding.forEach(card => {
+  [card2, card3].forEach(card => {
     card.classList.add('no-transition');
   });
 
   // Set initial state - cards visible from start, just positioned low
-  sliding.forEach((card, index) => {
+  [card2, card3].forEach((card, index) => {
     card.style.opacity = '1'; // Fully visible from start
     card.style.transform = `translateY(${1000 + (index * 500)}px)`;
   });
@@ -160,10 +162,13 @@ function initSkillCardScrollAnimation() {
       progress = 1; // Fully scrolled past section
     }
 
-    // Each card starts 500px lower than the one before it
-    sliding.forEach((card, index) => {
-      card.style.transform = `translateY(${(1000 + index * 500) * (1 - progress)}px)`;
-    });
+    // Card 2 - moves from 1000px to 0 based on progress
+    const card2Y = 1000 * (1 - progress);
+    card2.style.transform = `translateY(${card2Y}px)`;
+
+    // Card 3 - moves from 1500px to 0 based on progress
+    const card3Y = 1500 * (1 - progress);
+    card3.style.transform = `translateY(${card3Y}px)`;
   }
 
   // Initial update
