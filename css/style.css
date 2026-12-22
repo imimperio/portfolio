@@ -439,7 +439,7 @@ h6 { font-size: var(--text-lg); }
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: var(--space-xl);
 }
 
@@ -1084,6 +1084,29 @@ h6 { font-size: var(--text-lg); }
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-2xl);
   margin-bottom: var(--space-3xl);
+}
+
+/* Equal-height cards: stretch wrapper to the row, pin link to the bottom */
+.works-grid .work-item {
+  display: flex;
+}
+
+.works-grid .work-item .showcase-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.works-grid .work-item .showcase-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.works-grid .work-item .showcase-link {
+  margin-top: auto;
 }
 
 .work-item {

@@ -214,6 +214,18 @@
             <span class="skill-item">Positive Attitude</span>
           </div>
         </div>
+
+        <!-- AI Skills -->
+        <div class="skills-card" data-animate data-animate-delay="4">
+          <h3>AI Skills</h3>
+          <div class="skills-list-vertical">
+            <span class="skill-item">AI-assisted requirement analysis</span>
+            <span class="skill-item">Ideation with AI</span>
+            <span class="skill-item">Prototyping with Claude Code</span>
+            <span class="skill-item">Design with Figma MCP</span>
+            <span class="skill-item">AI-assisted dev handoff</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -235,6 +247,27 @@
         <article class="showcase-item" data-animate data-animate-delay="1">
           <div class="showcase-card-wrapper">
             <div class="showcase-image-container">
+              <img src="images/projects/second-brain/cover.png" alt="Second Brain Travel" class="showcase-image">
+              <div class="showcase-overlay"></div>
+            </div>
+            <div class="showcase-content">
+              <span class="showcase-badge">Interactive Prototype</span>
+              <h3 class="showcase-title">Second Brain Travel</h3>
+              <p class="showcase-desc">A service catalog explored as a trip through space, designed in Claude Design and built with Claude Code.</p>
+              <a href="second-brain-travel.html" class="showcase-link">
+                View Case Study
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="showcase-item" data-animate data-animate-delay="2">
+          <div class="showcase-card-wrapper">
+            <div class="showcase-image-container">
               <img src="images/projects/project-1.jpg" alt="Project 1" class="showcase-image"
                    onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%238B5CF6%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EProject%201%3C/text%3E%3C/svg%3E'">
               <div class="showcase-overlay"></div>
@@ -253,11 +286,11 @@
           </div>
         </article>
 
-        <!-- Project 2 -->
-        <article class="showcase-item" data-animate data-animate-delay="2">
+        <!-- Project 3 -->
+        <article class="showcase-item" data-animate data-animate-delay="3">
           <div class="showcase-card-wrapper">
             <div class="showcase-image-container">
-              <img src="images/projects/project-2.png" alt="Project 2" class="showcase-image"
+              <img src="images/projects/healthcare-hero.png" alt="Healthcare Application" class="showcase-image"
                    onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23EC4899%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EProject%202%3C/text%3E%3C/svg%3E'">
               <div class="showcase-overlay"></div>
             </div>
@@ -265,29 +298,7 @@
               <span class="showcase-badge">Mobile App</span>
               <h3 class="showcase-title">Healthcare Application</h3>
               <p class="showcase-desc">Telemedicine Application with easy appointment scheduling and user-friendly interface.</p>
-              <a href="#" class="showcase-link">
-                View Case Study
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3 -->
-        <article class="showcase-item" data-animate data-animate-delay="3">
-          <div class="showcase-card-wrapper">
-            <div class="showcase-image-container">
-              <img src="images/projects/project-3.jpg" alt="Project 3" class="showcase-image"
-                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%23F59E0B%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%22200%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2224%22 font-family=%22sans-serif%22%3EProject%203%3C/text%3E%3C/svg%3E'">
-              <div class="showcase-overlay"></div>
-            </div>
-            <div class="showcase-content">
-              <span class="showcase-badge">Website</span>
-              <h3 class="showcase-title">My Portfolio (Vibe Codes)</h3>
-              <p class="showcase-desc">First attempt at creating a personal portfolio website by Vibe Codes to showcase my work and skills.</p>
-              <a href="#" class="showcase-link">
+              <a href="Healthcare%20Application.html" class="showcase-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -455,6 +466,41 @@
             margin-bottom: clamp(3px, 0.8vw, 5px);
         }
 
+        .card .ai-note {
+            font-size: clamp(9px, 2.2vw, 11px);
+            line-height: 1.35;
+            color: #6B21A8;
+            border-top: 1px dashed #8B5CF6;
+            margin-top: 6px;
+            padding-top: 6px;
+        }
+
+        /* Small screens: stack the steps so the cards never overlap */
+        @media (max-width: 640px) {
+            #ux-process .wrapper {
+                width: 90vw;
+                height: auto;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+            #ux-process .dashed-ring,
+            #ux-process .center-circle {
+                display: none;
+            }
+            #ux-process .card {
+                position: relative;
+                left: auto !important;
+                top: auto !important;
+                transform: none !important;
+                width: 100%;
+            }
+            #ux-process .card .description,
+            #ux-process .card .ai-note {
+                font-size: 13px;
+            }
+        }
+
         .card .description {
             font-size: clamp(9px, 2.5vw, 12px);
             color: #1F2937;
@@ -481,6 +527,7 @@
             </div>
             <div class="title">DISCOVER</div>
             <div class="description">Research user needs &amp; pain points.</div>
+            <div class="ai-note">✦ AI summarises the requirement doc &amp; open questions.</div>
         </div>
 
         <div class="card" data-step="2">
@@ -490,6 +537,7 @@
             </div>
             <div class="title">DEFINE</div>
             <div class="description">Synthesize into problem statements.</div>
+            <div class="ai-note">✦ AI helps group pain points.</div>
         </div>
 
         <div class="card" data-step="3">
@@ -499,6 +547,7 @@
             </div>
             <div class="title">DESIGN</div>
             <div class="description">Wireframes, Vibe Coding, Prototypes, Visuals.</div>
+            <div class="ai-note">✦ Ideate with AI, build in Claude Code, MCP to Figma.</div>
         </div>
 
         <div class="card" data-step="4">
@@ -517,6 +566,7 @@
             </div>
             <div class="title">DELIVER</div>
             <div class="description">Finalize &amp; hand off to developers.</div>
+            <div class="ai-note">✦ AI-assisted handoff: components, tokens &amp; specs.</div>
         </div>
     </div>
 

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Center AI - Case Study | Patita UX/UI Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase-detail.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    h1, h2, h3, h4, h5, h6, .nav-link, .btn, .tool-name,
+    .detail-hero-title, .detail-hero-badge, .card-label, .feature-title {
+      font-family: 'Nunito', Arial, sans-serif !important;
+    }
+
+    .cc-step {
+      max-width: 1000px;
+      margin: 0 auto var(--space-3xl);
+    }
+    .cc-step-head {
+      display: flex;
+      gap: var(--space-lg);
+      align-items: flex-start;
+    }
+    body.intranet-theme .cc-step .process-step-number {
+      background: #212833;
+      color: #fcf2a4;
+    }
+    .cc-step-head h3 {
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-sm);
+    }
+    .cc-step-head p {
+      font-size: var(--text-base);
+      line-height: var(--leading-relaxed);
+      margin-bottom: var(--space-md);
+    }
+    .cc-step .finding-image {
+      max-width: 100%;
+      margin: var(--space-lg) auto 0;
+    }
+    .cc-pair {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .cc-discovery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-lg);
+      max-width: 1000px;
+      margin: var(--space-xl) auto 0;
+    }
+    .cc-discovery .finding-image {
+      margin: 0;
+    }
+    .cc-discovery figcaption {
+      margin-top: var(--space-sm);
+      font-size: var(--text-sm);
+      text-align: center;
+    }
+    .cc-intro {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body class="intranet-theme">
+  <!-- ============================================
+       Navigation
+       ============================================ -->
+  <nav class="navbar-wrapper">
+    <div class="navbar">
+      <div class="nav-menu-wrapper">
+        <div class="nav-menu">
+          <a href="index.html#hero" class="nav-link active">Home</a>
+          <a href="index.html#background" class="nav-link">Background</a>
+          <a href="index.html#skills" class="nav-link">Skills</a>
+          <a href="index.html#showcase" class="nav-link">Work</a>
+          <a href="index.html#ux-process" class="nav-link">Process</a>
+          <a href="works.html" class="btn btn-sm">All Projects</a>
+        </div>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       Hero Section
+       ============================================ -->
+  <section class="detail-hero">
+    <div class="container">
+      <div class="detail-hero-container">
+        <div class="detail-hero-content">
+          <a href="works.html" class="detail-hero-back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Back to Work
+          </a>
+
+          <div class="detail-hero-badges">
+            <span class="detail-hero-badge">Web App</span>
+            <span class="detail-hero-badge">UX/UI Design</span>
+            <span class="detail-hero-badge">AI Assistant</span>
+          </div>
+
+          <h1 class="detail-hero-title">Contact Center AI</h1>
+          <p class="detail-hero-desc">
+            An AI assistant for contact center agents. It listens to the call, picks up what the customer is asking about, searches the data automatically and shows the answer, so new agents can handle real calls in about one month instead of two to three.
+          </p>
+        </div>
+
+        <div class="detail-hero-image">
+          <img src="images/projects/contact-center-hero.png" alt="Contact Center AI search results screen">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Challenge & Solution
+       ============================================ -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="challenge-card">
+        <span class="card-label">The Challenge</span>
+        <div class="challenge-content">
+          <h3>Problem Statement</h3>
+          <p>
+            Customers call the contact center to ask about or report issues, such as requesting dividend documents, not receiving a document, or wanting to know which stock a payment they received belongs to.
+          </p>
+          <p>
+            In the old system the agent had to search by hand using whatever the customer said, then scan a long list of dividend records by eye. A new agent needed two to three months of learning before they could talk to customers with confidence.
+          </p>
+        </div>
+      </div>
+
+      <div class="role-card">
+        <span class="card-label">Solution</span>
+        <div class="role-content">
+          <h3>Let the system do the searching</h3>
+          <p>
+            The AI assistant reads the conversation, picks up keywords from what the agent repeats back to the customer, searches CRM and Vault automatically and highlights the matching records. The agent confirms the result with the customer and spends their attention on the conversation instead of the system.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Discovery
+       ============================================ -->
+  <section id="discovery" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Discovery</h2>
+        <p style="max-width: 1000px;">
+          I ran workshops with customer service staff and mapped each call scenario on sticky notes: the customer's question, the data the agent needs, which system holds it (CRM, Vault or Knowledge Base), the next action and the wrap up. Laying every step out side by side made the pain points of the old system visible, for example sorting every column, partially masked data and auto focus on search fields.
+        </p>
+      </div>
+
+      <div class="cc-discovery">
+        <figure>
+          <img src="images/projects/contact-center-discovery-1.jpg" alt="Workshop map: e-dividend and dividend cheque inquiry" class="finding-image">
+          <figcaption>Scenario 2 · e-Dividend and dividend cheque</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/contact-center-discovery-2.jpg" alt="Workshop map: tax certificate follow-up and investigation" class="finding-image">
+          <figcaption>Scenario 3 · Tax certificate follow-up and investigation</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       UI Flow (example use case)
+       ============================================ -->
+  <section id="flow" class="detail-section final-ui-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2><span class="highlight">UI Flow</span> · Example use case</h2>
+        <p style="max-width: 1000px;">
+          One call from start to finish: a customer says money from a dividend has arrived in their account, but they don't know which stock it came from.
+        </p>
+      </div>
+
+      <!-- Step 1 -->
+      <div class="cc-step">
+        <div class="cc-step-head">
+          <div class="process-step-number">01</div>
+          <div>
+            <h3>Receive the call</h3>
+            <p>
+              The call pops up with the caller's number and a live timer. If the number isn't in the system, the agent can identify the customer with an ID number and name, or pull the record from CRM and Vault. Transcript recording starts from the first second.
+            </p>
+          </div>
+        </div>
+        <img src="images/projects/contact-center-flow-1.png" alt="Incoming call screen with contact details form" class="finding-image">
+      </div>
+
+      <!-- Step 2 -->
+      <div class="cc-step">
+        <div class="cc-step-head">
+          <div class="process-step-number">02</div>
+          <div>
+            <h3>Talk with the customer while AI listens</h3>
+            <p>
+              Once the customer is verified, the profile and contact history sit on the left, and the full document list is ready on the right. The AI assistant is switched on and waits for the customer to say what they need.
+            </p>
+          </div>
+        </div>
+        <img src="images/projects/contact-center-flow-2.png" alt="Verified customer profile with AI assistant on" class="finding-image">
+      </div>
+
+      <!-- Step 3 -->
+      <div class="cc-step">
+        <div class="cc-step-head">
+          <div class="process-step-number">03</div>
+          <div>
+            <h3>AI picks up keywords and searches automatically</h3>
+            <p>
+              When the agent repeats the customer's question back, the AI reads that part of the transcript, turns it into search conditions (amount, document type, reference ID) and searches Vault. The agent can see exactly what the AI understood and what it is doing.
+            </p>
+          </div>
+        </div>
+        <img src="images/projects/contact-center-flow-3.png" alt="AI reading the transcript and searching Vault" class="finding-image">
+      </div>
+
+      <!-- Step 4 -->
+      <div class="cc-step">
+        <div class="cc-step-head">
+          <div class="process-step-number">04</div>
+          <div>
+            <h3>Show the matching records</h3>
+            <p>
+              Matching rows are highlighted at the top of the list, with the AI's search conditions shown as chips the agent can remove or edit. If the customer adds more detail, such as the date or bank account, the AI adds it to the search and narrows the results further.
+            </p>
+          </div>
+        </div>
+        <div class="cc-pair">
+          <img src="images/projects/contact-center-flow-4.png" alt="Search results with matching rows highlighted" class="finding-image">
+          <img src="images/projects/contact-center-flow-5.png" alt="Results narrowed after the customer adds more detail" class="finding-image">
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="cc-step">
+        <div class="cc-step-head">
+          <div class="process-step-number">05</div>
+          <div>
+            <h3>Wrap up the case</h3>
+            <p>
+              At the end of the call the AI summarises the conversation and drafts a log for each topic that came up. The agent reviews, edits and saves, and each topic becomes its own record.
+            </p>
+          </div>
+        </div>
+        <img src="images/projects/contact-center-flow-6.png" alt="Wrap-up drawer with AI summary and logs per topic" class="finding-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Outcome
+       ============================================ -->
+  <section id="outcome" class="detail-section outcome-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Outcome &amp; Results</h2>
+      </div>
+
+      <div class="outcome-grid">
+        <div class="outcome-metric">
+          <div class="outcome-value">30%+</div>
+          <div class="outcome-label">Less time per case</div>
+        </div>
+        <div class="outcome-metric">
+          <div class="outcome-value">~1 mo</div>
+          <div class="outcome-label">For a new agent to handle real customers, down from 2–3 months</div>
+        </div>
+        <div class="outcome-metric">
+          <div class="outcome-value">More calls</div>
+          <div class="outcome-label">Handled with the same number of people</div>
+        </div>
+      </div>
+
+      <div class="outcome-content">
+        <p>
+          We tested with new agents who had only one month of learning. They understood the system and used it with real customers. Because each case took more than 30% less time, the same team could answer more calls.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

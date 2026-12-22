@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Second Brain Travel - Case study on turning a service catalog into a trip through space: designed in Claude Design, handed off to Claude Code, shipped as an interactive prototype.">
+  <title>Second Brain Travel | Case Study | Patita UX/UI Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase-detail.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    h1, h2, h3, h4, h5, h6, .nav-link, .btn, .tool-name,
+    .detail-hero-title, .detail-hero-badge, .card-label, .feature-title {
+      font-family: 'Nunito', Arial, sans-serif !important;
+    }
+
+    .intranet-theme .demo-section {
+      background-color: #05061a !important;
+      color: var(--white);
+    }
+
+    .intranet-theme .demo-section .detail-section-header h2,
+    .intranet-theme .demo-section .detail-section-header p,
+    .intranet-theme .demo-section .demo-hint {
+      color: var(--white) !important;
+    }
+
+    .demo-frame {
+      position: relative;
+      max-width: 1200px;
+      margin: 0 auto;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-xs);
+      overflow: hidden;
+      background: #030308;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+    }
+
+    .demo-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .demo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      justify-content: center;
+      margin-top: var(--space-md);
+    }
+
+    .demo-hint {
+      max-width: 760px;
+      margin: var(--space-md) auto 0;
+      text-align: center;
+      font-size: var(--text-xs);
+      opacity: 0.75;
+    }
+
+    .hero-cover {
+      border-radius: var(--radius-xs);
+    }
+  </style>
+</head>
+<body class="intranet-theme">
+  <!-- ============================================
+       Navigation
+       ============================================ -->
+  <nav class="navbar-wrapper">
+    <div class="navbar">
+      <div class="nav-menu-wrapper">
+        <div class="nav-menu">
+          <a href="index.html#hero" class="nav-link active">Home</a>
+          <a href="index.html#background" class="nav-link">Background</a>
+          <a href="index.html#skills" class="nav-link">Skills</a>
+          <a href="index.html#showcase" class="nav-link">Work</a>
+          <a href="index.html#ux-process" class="nav-link">Process</a>
+          <a href="works.html" class="btn btn-sm">All Projects</a>
+        </div>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       Hero Section
+       ============================================ -->
+  <section class="detail-hero">
+    <div class="container">
+      <div class="detail-hero-container">
+        <div class="detail-hero-content">
+          <a href="index.html" class="detail-hero-back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 5l-7 7 7 7"/>
+            </svg>
+            Back to Work
+          </a>
+
+          <div class="detail-hero-badges">
+            <span class="detail-hero-badge">Interactive Prototype</span>
+            <span class="detail-hero-badge">Claude Design</span>
+          </div>
+
+          <h1 class="detail-hero-title">Second Brain Travel</h1>
+          <p class="detail-hero-desc">
+            Second Brain is an internal knowledge base that records a company's software: which services exist, which repos each one is made of, and which services depend on each other. Second Brain Travel is a new way to explore it. Departments are planets, service catalogs orbit them, the repos of a catalog circle it when you pick it, and the dependencies between teams are lines you can follow. Designed in Claude Design and built with Claude Code.
+          </p>
+        </div>
+
+        <div class="detail-hero-image">
+          <img src="images/projects/second-brain/cover.png" alt="Five department planets on a tilted orbit" class="hero-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Challenge & Role Section
+       ============================================ -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="challenge-card">
+        <span class="card-label">The Challenge</span>
+        <div class="challenge-content">
+          <h3>Problem Statement</h3>
+          <p>
+            The existing tool draws everything as one network graph: hundreds of dots joined by thin lines. It holds all the information, but it is very hard to read.
+          </p>
+          <p>
+            <strong>No overview.</strong> Every dot looks about the same, so there is no starting point and no way to tell where you are.
+          </p>
+          <p>
+            <strong>Size is invisible.</strong> You cannot tell which departments are large and which are small without counting.
+          </p>
+          <p>
+            <strong>Relationships are a tangle.</strong> To find out which systems connect to which, you have to follow a line through a crowd of other lines, and many of them cross.
+          </p>
+          <p>
+            <strong>Details live far from the map.</strong> Reading about one item means opening a long text panel and losing track of where it sits in the graph.
+          </p>
+          <p>
+            The goal was to show the shape of the whole system at a glance, who is big and who is connected to whom, and still let people go down to a single repo without getting lost.
+          </p>
+        </div>
+      </div>
+
+      <div class="role-card">
+        <span class="card-label">My Role</span>
+        <div class="role-content">
+          <h3>UX/UI Designer</h3>
+          <p>
+            I designed the whole experience in Claude Design: the travel metaphor, the screen flow, the motion, and the interaction rules. Then I wrote the handoff and had Claude Code build it, checking the result against my own design checklist.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Live Demo Section
+       ============================================ -->
+  <section id="demo" class="detail-section demo-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Try the Prototype</h2>
+        <p style="max-width: 900px; padding: 32px;">
+          Scroll to travel between departments, click a planet to land on it, then click a catalog to zoom in and see its repos. Search works from the top bar.
+        </p>
+      </div>
+
+      <div class="demo-frame">
+        <iframe src="second-brain-demo.html" title="Second Brain Travel interactive prototype" loading="lazy" allowfullscreen></iframe>
+      </div>
+
+      <div class="demo-actions">
+        <a href="second-brain-demo.html" target="_blank" rel="noopener" class="btn">Open full screen</a>
+      </div>
+      <p class="demo-hint">
+        The demo runs on fictional data. Department codes, catalog names and repo names are made up, but the structure and scale follow the real thing. It is designed for a 1440 × 900 desktop screen and scales down to fit.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Flow Section
+       ============================================ -->
+  <section id="flow" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>One Path, Every Time</h2>
+        <p style="max-width: 1200px; padding: 56px;">
+          A map with several ways in gets confusing fast. Whatever you use to start, whether scrolling, the index on the right, clicking a planet or searching, you always travel the same route: overview, then the planet's cover, then the department.
+        </p>
+      </div>
+
+      <div class="zigzag-content">
+        <div class="discovery-item">
+          <div class="problem-list">
+            <div class="problem-item">
+              <h3>1. Overview</h3>
+              <p>All five departments sit on one tilted orbit. Planet size follows how many repos a department holds, and planets in front are drawn larger, so the biggest teams read instantly.</p>
+            </div>
+            <div class="problem-item">
+              <h3>2. Planet cover</h3>
+              <p>Each department gets a full-screen cover with its headline numbers, its three largest catalogs and how many routes lead to other departments. Orange comets streak past for every few cross-department routes, so a quiet department looks quiet.</p>
+            </div>
+            <div class="problem-item">
+              <h3>3. Land</h3>
+              <p>"Land on" moves the planet to the center and hands over to the department view at exactly the same size, so there is no jump between the two screens.</p>
+            </div>
+            <div class="problem-item">
+              <h3>4. Department</h3>
+              <p>The planet slides to the left edge, three orbit rings are drawn, and every catalog appears as a satellite placed by how many links it has.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Design Decisions Section
+       ============================================ -->
+  <section id="decisions" class="detail-section" style="background-color: var(--yellow);">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Design Decisions</h2>
+      </div>
+
+      <div class="zigzag-content">
+        <div class="discovery-item">
+          <div class="problem-list">
+            <div class="problem-item">
+              <h3>Planets for departments, sized by repo count</h3>
+              <p>Size is something the eye reads before any text, so it answers “which departments are large and which are small” without counting. There are only five departments, so all of them fit on one screen and nobody has to remember what they saw earlier. Planets at the front of the tilted orbit are drawn a little larger, which adds depth and gives the eye an order to follow.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Show one level at a time</h3>
+              <p>The old graph shows everything at once. Here the data is split into levels: department, then catalog, then repo. Each screen holds only a handful of things (about 5, 25 and 80 at most), which keeps the amount a person has to take in at once small. It follows the idea of overview first, zoom in, details on demand.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Orbits mean something: the ring shows how connected a catalog is</h3>
+              <p>In a force-directed graph the position of a dot is an accident and keeps shifting. Here the inner ring holds catalogs with six or more links, the middle ring one to five, the outer ring none, and the layout never moves by itself. People remember where things are, and can tell hubs from loners at a glance without reading a label.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Routes are faint by default and bright on hover</h3>
+              <p>Drawing every route at full strength is what makes the old graph a tangle. Here all routes are drawn faintly, so the overall wiring is still visible, and hovering a catalog keeps only its own routes, brighter, with a dot moving along each one. Routes to other departments are bundled into one line per planet instead of one line to every dot.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Zoom in instead of navigating away</h3>
+              <p>Choosing a catalog zooms the camera 2× on the spot. The rest stays visible but faded, so the person never loses where this catalog sits in its department. Its repos spread around it as moons, bright for active ones and dim for retired ones, so health shows up as brightness and nobody has to read a status column.</p>
+            </div>
+            <div class="problem-item">
+              <h3>One path, with continuous motion</h3>
+              <p>Every way in, whether scroll, index, planet or search, goes through the same route, and the motion between screens is continuous: the planet keeps its exact size when it lands. That always tells people where they are and where they came from, instead of a page that suddenly jumps. The travel metaphor also makes a dry catalog feel worth exploring for people who are not engineers.</p>
+            </div>
+            <div class="problem-item">
+              <h3>A white drawer beside the map</h3>
+              <p>Exploring and reading are different jobs, so they get different surfaces: a dark map for exploring and a white panel with dark text for long reading. The drawer stays in the same place, has three levels that mirror the map (department, catalog, repo), and offers a back link and PREV / NEXT so people can step through items without returning to the map.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Say what is a guess</h3>
+              <p>Catalog kinds, repo kinds and the direction of a route are inferred, not recorded. They carry an “inferred” tag, and missing fields say “not in data” instead of showing an invented value. People trust a tool more when it is clear about what it does not know.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Search is a shortcut, not a second map</h3>
+              <p>Someone who already knows a name is better served by typing it than by exploring. Results are grouped as department, catalog and repo with the match highlighted, and choosing one travels the same route as everything else. Pressing Enter lights up every planet with matches and shows a count, so you can see where results cluster.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Motion that can be switched off</h3>
+              <p>The travel transitions carry the story, but with reduced motion enabled they become straight cuts. Everything clickable is a real button with a label, and keyboard focus is always visible.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Reflections Section
+       ============================================ -->
+  <section id="reflections" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>What I Took Away</h2>
+        <p style="max-width: 1200px; padding: 56px;">
+          This was my first time designing motion that feels three-dimensional. Nothing here uses a 3D engine: the depth comes from flat layers that scale, move and fade at different speeds. Each lesson below comes with the UX reason it matters.
+        </p>
+      </div>
+
+      <div class="zigzag-content">
+        <div class="discovery-item">
+          <div class="problem-list">
+            <div class="problem-item">
+              <h3>Depth is cheap: size, speed and order</h3>
+              <p>Things in front are larger, far things move more slowly, and the big department letters flip in one by one with a little perspective. I expected to need real 3D, and I did not.</p>
+              <p><strong>UX:</strong> depth gives the eye an order to read in, so the biggest department is noticed first, with no extra labels.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Motion should carry information</h3>
+              <p>Going forward, the old planet sweeps out to the bottom left and the next one arrives from the top right. Going back reverses it.</p>
+              <p><strong>UX:</strong> direction tells people where they came from and where they are going, so a trip through the system never feels like a jump between pages.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Continuity lives in the numbers</h3>
+              <p>When a planet lands, it must end at exactly the size the department screen starts with (264 to 327 pixels, depending on the department). I learned to write sizes and timings down and check them, not judge by feel.</p>
+              <p><strong>UX:</strong> an object that keeps its identity across screens lets people feel they are in one place, which keeps them oriented.</p>
+            </div>
+            <div class="problem-item">
+              <h3>Slow down, and leave a way out</h3>
+              <p>One scroll tick moves exactly one planet, and extra ticks are ignored for about a second and a half. With reduced motion turned on, every transition becomes a straight cut.</p>
+              <p><strong>UX:</strong> pacing prevents accidental skipping on a fast trackpad, and an opt-out respects people who are sensitive to movement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

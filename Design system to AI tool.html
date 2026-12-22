@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Design System to AI - Case study on designing a brand-new, AI-ready enterprise component library: from Mood & Tone, Figma component design, to MCP-powered export that lets AI agents build real UI directly from the design system.">
+  <title>Design System to AI | Case Study | Patita UX/UI Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase-detail.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    h1, h2, h3, h4, h5, h6, .nav-link, .btn, .tool-name,
+    .detail-hero-title, .detail-hero-badge, .card-label, .feature-title {
+      font-family: 'Nunito', Arial, sans-serif !important;
+    }
+
+    .bridge-section {
+      background-color: var(--yellow);
+    }
+
+    .bridge-split {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2xl);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .bridge-split-image {
+      flex: 0 0 380px;
+    }
+
+    .bridge-split-image img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      border: var(--space-sm) solid var(--white);
+      box-shadow: var(--shadow-md);
+    }
+
+    .bridge-split-content {
+      flex: 1;
+    }
+
+    @media (max-width: 768px) {
+      .bridge-split {
+        flex-direction: column;
+      }
+
+      .bridge-split-image {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 380px;
+      }
+    }
+
+    /* .highlight defaults to a yellow background — invisible against this
+       section's own yellow background, so it needs a contrasting swap here. */
+    .bridge-section .highlight {
+      background-color: var(--white);
+    }
+
+    .poc-section {
+      background-color: var(--pink-light);
+    }
+  </style>
+</head>
+<body class="intranet-theme">
+  <!-- ============================================
+       Navigation
+       ============================================ -->
+  <nav class="navbar-wrapper">
+    <div class="navbar">
+      <div class="nav-menu-wrapper">
+        <div class="nav-menu">
+          <a href="index.html#hero" class="nav-link active">Home</a>
+          <a href="index.html#background" class="nav-link">Background</a>
+          <a href="index.html#skills" class="nav-link">Skills</a>
+          <a href="index.html#showcase" class="nav-link">Work</a>
+          <a href="index.html#ux-process" class="nav-link">Process</a>
+          <a href="works.html" class="btn btn-sm">All Projects</a>
+        </div>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       Hero Section
+       ============================================ -->
+  <section class="detail-hero">
+    <div class="container">
+      <div class="detail-hero-container">
+        <div class="detail-hero-content">
+          <a href="index.html" class="detail-hero-back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 5l-7 7 7 7"/>
+            </svg>
+            Back to Work
+          </a>
+
+          <div class="detail-hero-badges">
+            <span class="detail-hero-badge">Design System</span>
+            <span class="detail-hero-badge">AI Tooling</span>
+          </div>
+
+          <h1 class="detail-hero-title">Design System to AI</h1>
+          <p class="detail-hero-desc">
+            The enterprise's existing components lived in a private GitLab repo and couldn't be reused directly, so the Enterprise team set out to design a brand-new component library from scratch — this time with a new requirement: AI agents must be able to use it too. This project covers the journey from Mood & Tone, building components in Figma, to bridging design into AI through MCP — turning a visual design system into structured data that AI can read and build real UI from.
+          </p>
+        </div>
+
+        <div class="detail-hero-image">
+          <img src="images/projects/design-system-ai-hero.png" alt="Design System to AI Hero"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22%3E%3Crect fill=%22%23f7deff%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%22300%22 y=%22200%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22Nunito, sans-serif%22%3EDesign System to AI%3C/text%3E%3C/svg%3E'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Challenge & Role Section
+       ============================================ -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="challenge-card">
+        <span class="card-label">The Challenge</span>
+        <div class="challenge-content">
+          <h3>Problem Statement</h3>
+          <p>
+            The organization's existing UI components were built as code inside a private GitLab repository, tightly coupled to a legacy tech stack. They couldn't be reused directly across products, and there was no way for an AI agent to read or consume them either.
+          </p>
+          <p>
+            The Enterprise team decided the only way forward was to design a completely new component library — one that met visual/brand standards and was structured so an AI agent could pick it up and build real interfaces from it.
+          </p>
+        </div>
+      </div>
+
+      <div class="role-card">
+        <span class="card-label">My Role</span>
+        <div class="role-content">
+          <h3>Product / UI Designer</h3>
+          <p>
+            I owned the design side of this initiative end to end: exploring Mood & Tone directions and aligning them with the PM, designing the full component library in Figma with complete states and variants, and bridging that design work into AI through an MCP-powered export pipeline — structuring the output into the token and component data an AI agent needs to build UI on its own.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Mood & Tone Exploration Section
+       ============================================ -->
+  <section id="mood-tone" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Mood & Tone Exploration</h2>
+        <p style="max-width: 1200px; padding: 56px;">
+          Before any component took shape, the visual direction had to be settled first. The organization's existing CI colors were solid and recognizable, but felt corporate and stiff for the products this new library would serve. I explored several mood boards that kept the same CI hues but shifted the shade and tint balance toward something lighter and more playful — then brought each direction to the PM to align on tone before moving into component design.
+        </p>
+      </div>
+
+      <div style="max-width: 1000px; margin: 0 auto;">
+        <img src="images/projects/mood-tone-exploration.png" alt="Mood & Tone Exploration Moodboard"
+             class="finding-image"
+             onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22600%22%3E%3Crect fill=%22%23ffffff%22 width=%221000%22 height=%22600%22/%3E%3Ctext x=%22500%22 y=%22300%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22Nunito, sans-serif%22%3EMood and Tone Moodboard%3C/text%3E%3C/svg%3E'">
+      </div>
+
+      <div class="key-findings-content">
+        <p class="finding-desc">
+          <span class="highlight">The direction that got approved</span> kept the organization's CI hue family fully intact for brand recognition, but adjusted saturation and tint across the palette to feel more energetic and approachable — striking a balance between "still unmistakably on-brand" and "no longer stiff." This adjusted palette became the color foundation carried into every component built afterward.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Tools Section
+       ============================================ -->
+  <section id="tools" class="detail-section tools-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Tools & Technologies</h2>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/figma-icon.png" alt="Figma">
+          </div>
+          <span class="tool-name">Figma</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/figjam-icon.png" alt="FigJam">
+          </div>
+          <span class="tool-name">FigJam</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/figma-mcp-icon.png" alt="Figma MCP"
+                 onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2256%22 height=%2256%22%3E%3Crect fill=%22%23f7deff%22 width=%2256%22 height=%2256%22 rx=%228%22/%3E%3Ctext x=%2228%22 y=%2233%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2214%22 font-family=%22Nunito, sans-serif%22 font-weight=%22700%22%3EMCP%3C/text%3E%3C/svg%3E'">
+          </div>
+          <span class="tool-name">Figma MCP</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/ai-agent-icon.png" alt="AI Agent (Claude Code)"
+                 onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2256%22 height=%2256%22%3E%3Crect fill=%22%23f7deff%22 width=%2256%22 height=%2256%22 rx=%228%22/%3E%3Ctext x=%2228%22 y=%2233%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2214%22 font-family=%22Nunito, sans-serif%22 font-weight=%22700%22%3EAI%3C/text%3E%3C/svg%3E'">
+          </div>
+          <span class="tool-name">AI Agent</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/design-tokens-icon.png" alt="Design Tokens (CSV)"
+                 onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2256%22 height=%2256%22%3E%3Crect fill=%22%23f7deff%22 width=%2256%22 height=%2256%22 rx=%228%22/%3E%3Ctext x=%2228%22 y=%2233%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2212%22 font-family=%22Nunito, sans-serif%22 font-weight=%22700%22%3ECSV%3C/text%3E%3C/svg%3E'">
+          </div>
+          <span class="tool-name">Design Tokens</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/markdown-icon.png" alt="Documentation (Markdown)"
+                 onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2256%22 height=%2256%22%3E%3Crect fill=%22%23f7deff%22 width=%2256%22 height=%2256%22 rx=%228%22/%3E%3Ctext x=%2228%22 y=%2233%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2212%22 font-family=%22Nunito, sans-serif%22 font-weight=%22700%22%3EMD%3C/text%3E%3C/svg%3E'">
+          </div>
+          <span class="tool-name">Documentation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Component Design Process Section
+       ============================================ -->
+  <section id="component-process" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Component Design Process</h2>
+        <p style="max-width: 1200px; padding: 56px;">
+          With the Mood & Tone direction approved, the next step was turning it into an actual component library in Figma — one built to be picked up by an AI agent later, not just looked at by humans. That meant designing with more discipline than a typical UI kit: every state accounted for, every token systemized, every layer named on purpose.
+        </p>
+      </div>
+
+      <div style="max-width: 1000px; margin: 0 auto;">
+        <img src="images/projects/component-library-figma.png" alt="Component Library in Figma"
+             class="finding-image"
+             onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22600%22%3E%3Crect fill=%22%23ffffff%22 width=%221000%22 height=%22600%22/%3E%3Ctext x=%22500%22 y=%22300%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22Nunito, sans-serif%22%3EComponent Library in Figma%3C/text%3E%3C/svg%3E'">
+      </div>
+
+      <div class="zigzag-content">
+        <div class="discovery-item">
+          <div class="problem-list">
+            <div class="problem-item">
+              <h3>1. Prioritize by usage</h3>
+              <p>Started with the components used most often across the product — Button, Input, Card — before moving to complex ones like Modal and Upload, so the highest-impact pieces were AI-ready first.</p>
+            </div>
+            <div class="problem-item">
+              <h3>2. Design every state & variant</h3>
+              <p>Each component was built with its full state set in Figma — Default, Hover, Press, Disable, Focus at minimum — so nothing was left for an AI agent to guess at build time.</p>
+            </div>
+            <div class="problem-item">
+              <h3>3. Turn the palette into Figma Variables</h3>
+              <p>The adjusted Mood & Tone palette, along with spacing, typography, and radius, was set up as Figma Variables instead of hardcoded values on each layer — the same foundation every component would reference.</p>
+            </div>
+            <div class="problem-item">
+              <h3>4. Systematic naming — including AI-assisted renaming</h3>
+              <p>Every layer and variable followed one consistent naming convention end to end, since this is exactly what MCP later reads to generate the component data. Legacy and default Figma layer names ("Rectangle 214", "Group 39") were batch-renamed with AI to match the convention instead of by hand.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Design-to-AI Bridge Section
+       ============================================ -->
+  <section id="design-to-ai-bridge" class="detail-section bridge-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Design-to-AI Bridge</h2>
+      </div>
+
+      <div class="bridge-split">
+        <div class="bridge-split-image">
+          <img src="images/projects/mcp-bridge-diagram.png" alt="Design-to-AI Bridge via MCP"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22800%22%3E%3Crect fill=%22%23ffffff%22 width=%22800%22 height=%22800%22/%3E%3Ctext x=%22400%22 y=%22400%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2228%22 font-family=%22Nunito, sans-serif%22%3EFigma to MCP to AI%3C/text%3E%3C/svg%3E'">
+        </div>
+
+        <div class="bridge-split-content">
+          <p class="finding-desc">
+            Once every layer and variable in Figma followed the naming convention, I used the Figma MCP Server to read the file directly — component structure, variable bindings, every state — pulled straight out of the design file itself, already labeled correctly because the naming work was done upstream in Figma, not guessed afterward.
+          </p>
+          <p class="finding-desc">
+            That output was deliberately split into two separate folders: <span class="highlight">tokens/</span> — one CSV per primitive (color, spacing, typography, radius, border, size, shadow) — and <span class="highlight">component/</span> — one CSV per component (button, input, card, and so on). Every column inside every component CSV points to a token name, never a raw hex code or pixel value. The reason: if one shade in the playful CI palette ever needs adjusting, it changes once inside <span class="highlight">tokens/color.csv</span>, and every component referencing that token name inherits the fix the next time an AI agent builds — instead of hunting through dozens of component files for a value that quietly drifted out of sync.
+          </p>
+          <p class="finding-desc">
+            Each component CSV is paired with a short Markdown usage note for the parts a spreadsheet alone can't explain — when to use a bordered card versus an elevated one, for example. That's what turns the export from "a folder of CSV files" into something an AI agent can actually build a consistent, real UI from.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Proof of Concept: AI-Generated UI Section
+       ============================================ -->
+  <section id="proof-of-concept" class="detail-section poc-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Proof of Concept: AI-Generated UI</h2>
+        <p style="max-width: 1200px; padding: 56px;">
+          Explaining that the pipeline works is one thing — proving it is another. So I ran an actual test: picked one component-heavy screen from the Figma file, handed an AI coding agent nothing but the exported <span class="highlight">tokens/</span> and <span class="highlight">component/</span> files — no Figma file, no screenshot, no extra instructions — and asked it to build the screen from scratch.
+        </p>
+      </div>
+
+      <div class="key-findings-content">
+        <div class="finding-item">
+          <div class="before-after-slider">
+            <div class="before-after-container">
+              <img src="images/projects/poc-figma-design.png" alt="Original Figma Design" class="before-image"
+                   onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22600%22%3E%3Crect fill=%22%23f7deff%22 width=%221000%22 height=%22600%22/%3E%3Ctext x=%22500%22 y=%22300%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22Nunito, sans-serif%22%3EOriginal Figma Design%3C/text%3E%3C/svg%3E'">
+              <div class="after-wrapper">
+                <img src="images/projects/poc-ai-generated.png" alt="AI-Generated UI" class="after-image"
+                     onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22600%22%3E%3Crect fill=%22%23f7deff%22 width=%221000%22 height=%22600%22/%3E%3Ctext x=%22500%22 y=%22300%22 text-anchor=%22middle%22 fill=%22%232932ff%22 font-size=%2224%22 font-family=%22Nunito, sans-serif%22%3EAI-Generated UI%3C/text%3E%3C/svg%3E'">
+              </div>
+              <div class="slider-handle">
+                <span class="handle-label">Figma Design</span>
+                <span class="handle-icon">↔</span>
+                <span class="handle-label">AI-Built</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="finding-desc">
+            <span class="highlight">Zero hardcoded values</span> in the output — every color, spacing, and radius the AI wrote traced back to a token name inside the CSV files. Layout, states, and spacing matched the original Figma design closely enough that the two are hard to tell apart at a glance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Guard Rails / Validation Section
+       ============================================ -->
+  <section id="guard-rails" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Guard Rails / Validation</h2>
+        <p style="max-width: 1200px; padding: 56px;">
+          An AI agent producing a screen that "looks right" isn't the same as producing one that's actually correct. Before calling the Proof of Concept a pass, I ran its output back through the same checklist that gates every build in this pipeline.
+        </p>
+      </div>
+
+      <div class="zigzag-content">
+        <div class="discovery-item">
+          <div class="problem-list">
+            <div class="problem-item">
+              <h3>✓ No hardcoded values</h3>
+              <p>Every color, spacing, radius, and typography value in the AI's output traced back to a token name in the CSV — not a raw hex code or pixel value typed in on its own judgment.</p>
+            </div>
+            <div class="problem-item">
+              <h3>✓ Every state accounted for</h3>
+              <p>Default, Hover, Press, Disable, and Focus were checked individually, not just the happy-path screen — a state left undefined in Figma is a state the AI has to guess at.</p>
+            </div>
+            <div class="problem-item">
+              <h3>✓ Accessible by default</h3>
+              <p>Accessible color tokens were used wherever contrast mattered, and focus states were visibly present — not stripped out for looking "cleaner."</p>
+            </div>
+            <div class="problem-item">
+              <h3>✓ Naming stayed intact</h3>
+              <p>Nothing in the output referenced a component or token by a name that didn't exist in the CSV — a sign the naming convention from the Figma stage held all the way through to the final build.</p>
+            </div>
+            <div class="problem-item">
+              <h3>✓ Checked back against the original design</h3>
+              <p>The AI-built screen was compared side by side with the source Figma file one more time before sign-off, not just trusted because the checklist above passed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Before-After Slider Functionality
+    document.querySelectorAll('.before-after-slider').forEach(slider => {
+      const container = slider.querySelector('.before-after-container');
+      const afterWrapper = slider.querySelector('.after-wrapper');
+      const handle = slider.querySelector('.slider-handle');
+
+      let isDragging = false;
+
+      function updateSlider(x) {
+        const rect = container.getBoundingClientRect();
+        let percentage = ((x - rect.left) / rect.width) * 100;
+        percentage = Math.max(0, Math.min(100, percentage));
+
+        afterWrapper.style.width = percentage + '%';
+        handle.style.left = percentage + '%';
+      }
+
+      container.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        updateSlider(e.clientX);
+        e.preventDefault();
+      });
+
+      document.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+          updateSlider(e.clientX);
+        }
+      });
+
+      document.addEventListener('mouseup', () => {
+        isDragging = false;
+      });
+
+      container.addEventListener('touchstart', (e) => {
+        isDragging = true;
+        updateSlider(e.touches[0].clientX);
+      });
+
+      document.addEventListener('touchmove', (e) => {
+        if (isDragging) {
+          updateSlider(e.touches[0].clientX);
+        }
+      });
+
+      document.addEventListener('touchend', () => {
+        isDragging = false;
+      });
+
+      container.addEventListener('click', (e) => {
+        if (!isDragging) {
+          updateSlider(e.clientX);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

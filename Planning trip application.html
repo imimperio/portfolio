@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planning trip application Case Study - UX/UI Design Project covering persona definition, feature discovery, wireframes, and usability testing for a travel planning app.">
+  <title>Planning trip application | Case Study | Patita UX/UI Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase-detail.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    h1, h2, h3, h4, h5, h6, .nav-link, .btn, .tool-name,
+    .detail-hero-title, .detail-hero-badge, .card-label, .feature-title {
+      font-family: 'Nunito', Arial, sans-serif !important;
+    }
+    .ut-gallery { position: relative; margin-top: 32px; }
+    .ut-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; gap: 16px; scrollbar-width: none; border-radius: 24px; }
+    .ut-track::-webkit-scrollbar { display: none; }
+    .ut-slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; }
+    .ut-slide img { width: 100%; height: auto; display: block; border-radius: 24px; }
+    .ut-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.2); font-size: 20px; cursor: pointer; z-index: 2; }
+    .ut-btn:disabled { opacity: .35; cursor: default; }
+    .ut-prev { left: 12px; } .ut-next { right: 12px; }
+    .ut-dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+    .ut-dot { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: #c9c9d6; cursor: pointer; }
+    .ut-dot.active { background: #2932ff; }
+  </style>
+</head>
+<body class="intranet-theme">
+  <!-- ============================================
+       Navigation
+       ============================================ -->
+  <nav class="navbar-wrapper">
+    <div class="navbar">
+      <div class="nav-menu-wrapper">
+        <div class="nav-menu">
+          <a href="index.html#hero" class="nav-link active">Home</a>
+          <a href="index.html#background" class="nav-link">Background</a>
+          <a href="index.html#skills" class="nav-link">Skills</a>
+          <a href="index.html#showcase" class="nav-link">Work</a>
+          <a href="index.html#ux-process" class="nav-link">Process</a>
+          <a href="works.html" class="btn btn-sm">All Projects</a>
+        </div>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       Hero Section (using Showcase-template.html layout)
+       ============================================ -->
+  <section class="detail-hero">
+    <div class="container">
+      <div class="detail-hero-container">
+        <div class="detail-hero-content">
+          <a href="index.html" class="detail-hero-back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 5l-7 7 7 7"/>
+            </svg>
+            Back to Work
+          </a>
+
+          <div class="detail-hero-badges">
+            <span class="detail-hero-badge">Mobile App</span>
+            <span class="detail-hero-badge">UX/UI Design</span>
+          </div>
+
+          <h1 class="detail-hero-title">Planning trip application</h1>
+          <p class="detail-hero-desc">
+            The client wanted to develop a travel planning app but was unsure of the target user group. We identified the essential features and created user personas, starting the development process from the very beginning.
+          </p>
+        </div>
+
+        <div class="detail-hero-image">
+          <img src="images/projects/planning-trip-hero.png" alt="Planning trip application Hero">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Challenge & Role Section
+       ============================================ -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="challenge-card">
+        <span class="card-label">Challenge</span>
+        <div class="challenge-content">
+          <p>
+            Initially, the client only mentioned wanting to develop a travel planning app but was unsure of the target user group (though they anticipated it might be Gen Z). Therefore, they require us to identify the essential features for the app and create user personas, necessitating the development process from the very beginning.
+          </p>
+        </div>
+      </div>
+
+      <div class="role-card">
+        <span class="card-label">Role</span>
+        <div class="role-content">
+          <p>
+            This project involves collaboration with a team of 2 UX designers and 2 marketing professionals. Responsibilities include conceptualizing features, creating user journeys and user flows, as well as designing surveys and conducting interviews to develop user personas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Tools Section
+       ============================================ -->
+  <section id="tools" class="detail-section tools-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Tools</h2>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/figma-icon.png" alt="Figma">
+          </div>
+          <span class="tool-name">Figma</span>
+          <span class="tool-desc" style="font-size: 12px; opacity: 0.7;">For design &amp; prototype</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/figjam-icon.png" alt="Figjam">
+          </div>
+          <span class="tool-name">Figjam</span>
+          <span class="tool-desc" style="font-size: 12px; opacity: 0.7;">For group brainstorm &amp; workflow</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/discovery-process-icon.png" alt="Aidaform">
+          </div>
+          <span class="tool-name">Aidaform</span>
+          <span class="tool-desc" style="font-size: 12px; opacity: 0.7;">For interview process</span>
+        </div>
+
+        <div class="tool-item">
+          <div class="tool-icon">
+            <img src="images/projects/testing-icon.png" alt="Google sheet">
+          </div>
+          <span class="tool-name">Google sheet</span>
+          <span class="tool-desc" style="font-size: 12px; opacity: 0.7;">For collect &amp; analyze usabilities test</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Design Process Section
+       ============================================ -->
+  <section id="process" class="detail-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Design process</h2>
+        <p style="max-width: 1200px;">This design process begins with identifying personas and features to be developed, followed by creating wireframes and UI. Afterward, the designs are tested with target user groups, and subsequent improvements are made before proceeding with actual development.</p>
+      </div>
+
+      <div class="zigzag-content">
+        <div class="discovery-item">
+          <div class="problem-list">
+            <div class="problem-item">
+              <h3>1. Define persona &amp; basic feature</h3>
+              <p>The process of developing personas involves multiple methods to accurately address the target audience and identify the 'kill feature.' These methods include:</p>
+              <p>1. Brainstorming to identify needs, values, usage, and solutions to determine what will attract users to the app.</p>
+              <p>2. Creating user journeys to understand the context.</p>
+              <p>3. Designing surveys and conducting interviews segmented by generation (X, Y, Z).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="discovery-item">
+          <img src="images/projects/planning-trip-process.png" alt="Competitor analysis, needs and values mapping, and user journey"
+               class="finding-image">
+        </div>
+
+        <div class="discovery-item">
+          <p class="finding-desc">After conducting phone interviews with 30 target users, the gathered information will be detailed and categorized into:</p>
+          <p class="finding-desc">1. Gains<br>2. Pain Points<br>3. Behaviors<br>4. Suggestions</p>
+          <img src="images/projects/planning-trip-behavior.png" alt="Behavior mapping of interview findings by age group"
+               class="finding-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Usability Test Section
+       ============================================ -->
+  <section class="detail-section final-ui-section">
+    <div class="container">
+      <div class="detail-section-header">
+        <h2>Usability test</h2>
+      </div>
+
+      <div class="key-findings-content">
+        <p class="finding-desc">
+          After categorizing the information, the initial features for the app were identified. We then created wireframes and UI designs, which were subsequently used for usability testing with 10 users matching with personas.
+        </p>
+        <p class="finding-desc">
+          During the usability tests, tasks based on different features were created for users to complete. Feedback from these tests was used to make improvements, then tested again to ensure the changes met the objectives. An example of the tasks being tested and resulted is shown in the image below.
+        </p>
+
+        <div class="ut-gallery" aria-roledescription="carousel" aria-label="Usability test results">
+          <button class="ut-btn ut-prev" type="button" aria-label="Previous image">&#8249;</button>
+          <div class="ut-track">
+          <figure class="ut-slide"><img src="images/projects/planning-trip-usability-cover.png" alt="Usability test tasks: Task 1 Personalized Question"></figure>
+          <figure class="ut-slide"><img src="images/projects/planning-trip-usability-1.png" alt="Task 1 Personalized Question flow and result"></figure>
+          <figure class="ut-slide"><img src="images/projects/planning-trip-usability-2.png" alt="Task 1 additional feedback from users"></figure>
+          <figure class="ut-slide"><img src="images/projects/planning-trip-usability-3.png" alt="Task 1 design improvements"></figure>
+          </div>
+          <button class="ut-btn ut-next" type="button" aria-label="Next image">&#8250;</button>
+          <div class="ut-dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Before-After Slider Functionality
+    document.querySelectorAll('.before-after-slider').forEach(slider => {
+      const container = slider.querySelector('.before-after-container');
+      const afterWrapper = slider.querySelector('.after-wrapper');
+      const handle = slider.querySelector('.slider-handle');
+
+      let isDragging = false;
+
+      function updateSlider(x) {
+        const rect = container.getBoundingClientRect();
+        let percentage = ((x - rect.left) / rect.width) * 100;
+        percentage = Math.max(0, Math.min(100, percentage));
+
+        afterWrapper.style.width = percentage + '%';
+        handle.style.left = percentage + '%';
+      }
+
+      // Mouse events
+      container.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        updateSlider(e.clientX);
+        e.preventDefault();
+      });
+
+      document.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+          updateSlider(e.clientX);
+        }
+      });
+
+      document.addEventListener('mouseup', () => {
+        isDragging = false;
+      });
+
+      // Touch events
+      container.addEventListener('touchstart', (e) => {
+        isDragging = true;
+        updateSlider(e.touches[0].clientX);
+      });
+
+      document.addEventListener('touchmove', (e) => {
+        if (isDragging) {
+          updateSlider(e.touches[0].clientX);
+        }
+      });
+
+      document.addEventListener('touchend', () => {
+        isDragging = false;
+      });
+
+      // Click to jump
+      container.addEventListener('click', (e) => {
+        if (!isDragging) {
+          updateSlider(e.clientX);
+        }
+      });
+    });
+  </script>
+  <script>
+    document.querySelectorAll('.ut-gallery').forEach(g => {
+      const track = g.querySelector('.ut-track');
+      const slides = [...track.children];
+      const prev = g.querySelector('.ut-prev'), next = g.querySelector('.ut-next');
+      const dots = g.querySelector('.ut-dots');
+      let idx = 0;
+      const go = i => track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+      slides.forEach((_, i) => {
+        const d = document.createElement('button');
+        d.className = 'ut-dot'; d.type = 'button'; d.setAttribute('aria-label', 'Image ' + (i + 1));
+        d.addEventListener('click', () => go(i));
+        dots.appendChild(d);
+      });
+      const sync = () => {
+        idx = Math.round(track.scrollLeft / (slides[0].offsetWidth + 16));
+        prev.disabled = idx === 0; next.disabled = idx === slides.length - 1;
+        [...dots.children].forEach((d, i) => d.classList.toggle('active', i === idx));
+      };
+      prev.addEventListener('click', () => go(Math.max(0, idx - 1)));
+      next.addEventListener('click', () => go(Math.min(slides.length - 1, idx + 1)));
+      track.addEventListener('scroll', sync, { passive: true });
+      sync();
+    });
+  </script>
+</body>
+</html>
